@@ -8,9 +8,10 @@ app a través de GitHub Pages, desde `https://robertomdlt.github.io/farsights-es
 | España | 37 | 21/12/2026 |
 | Andorra | 3 | 21/12/2026 |
 | Pirineo francés | 34 | 21/12/2026 |
+| Alpes franceses | 119 | 25/12/2026 |
 
 Hasta el 26/12/2026 estaban en [farsights-datos](https://github.com/robertomdlt/farsights-datos), carpeta `ski/v1/`. Allí queda
-una copia para las versiones de la app que aún la leen.
+una copia, sin los Alpes, para las versiones de la app que aún la leen.
 
 ## `ski/v1/`
 
@@ -28,5 +29,6 @@ El formato completo y cómo se genera: `docs/pistas-esqui/datos.md` del reposito
 - Pistas, remontes y servicios: © colaboradores de OpenStreetMap, [ODbL](https://opendatacommons.org/licenses/odbl/). Ver
   https://www.openstreetmap.org/copyright.
 - Relieve, reunido por [Mapterhorn](https://mapterhorn.com/attribution): MDT del Instituto Geográfico Nacional (CC BY 4.0
-  scne.es) en España, RGE ALTI / LiDAR HD del IGN de Francia (Licence Ouverte 2.0) y Copernicus DEM GLO-30 (© DLR, Airbus ·
-  UE/ESA) en Andorra. Cada estación lleva el suyo en `reliefCredit`.
+  scne.es) en España, RGE ALTI / LiDAR HD del IGN de Francia (Licence Ouverte 2.0), Copernicus DEM GLO-30 (© DLR, Airbus ·
+  UE/ESA) en Andorra y, donde una estación francesa asoma al país vecino, swissALTI3D (© swisstopo) y TINITALY (© INGV y
+  regiones, CC BY 4.0). Cada estación lleva el suyo en `reliefCredit`.
