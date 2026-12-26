@@ -9,13 +9,21 @@ app a través de GitHub Pages, desde `https://robertomdlt.github.io/farsights-es
 | Andorra | 3 | 21/12/2026 |
 | Pirineo francés | 34 | 21/12/2026 |
 | Alpes franceses | 119 | 25/12/2026 |
+| Suiza, con el Jura | 279 | 25/12/2026 |
+| Austria | 261 | 25/12/2026 |
+| Alpes italianos | 139 | 25/12/2026 |
+| Alpes de Baviera | 64 | 25/12/2026 |
+| Eslovenia | 18 | 25/12/2026 |
+| Liechtenstein | 2 | 25/12/2026 |
 
 Hasta el 26/12/2026 estaban en [farsights-datos](https://github.com/robertomdlt/farsights-datos), carpeta `ski/v1/`. Allí queda
 una copia, sin los Alpes, para las versiones de la app que aún la leen.
 
 ## `ski/v1/`
 
-- `index.json`: todas las estaciones, con sus cotas, recuentos, web, zona y créditos.
+- `index-2.json`: todas las estaciones, con sus cotas, recuentos, web, zona y créditos.
+- `index.json`: solo las 193 primeras (España, Andorra y Francia), para las versiones de la app que no están preparadas para
+  tantas. No se cambia.
 - `<id>.json` (tipo y número de OpenStreetMap, `r2946764`): pistas, remontes, cumbres y servicios. Puntos en metros enteros
   respecto al centro (`x` al este, `y` al norte); las líneas, como diferencias.
 - `<id>.png`: relieve cuadrado, de los puntos por lado que dice `relief.size`. R y G, la altura en medios metros; B, qué cubre
@@ -30,5 +38,6 @@ El formato completo y cómo se genera: `docs/pistas-esqui/datos.md` del reposito
   https://www.openstreetmap.org/copyright.
 - Relieve, reunido por [Mapterhorn](https://mapterhorn.com/attribution): MDT del Instituto Geográfico Nacional (CC BY 4.0
   scne.es) en España, RGE ALTI / LiDAR HD del IGN de Francia (Licence Ouverte 2.0), Copernicus DEM GLO-30 (© DLR, Airbus ·
-  UE/ESA) en Andorra y, donde una estación francesa asoma al país vecino, swissALTI3D (© swisstopo) y TINITALY (© INGV y
-  regiones, CC BY 4.0). Cada estación lleva el suyo en `reliefCredit`.
+  UE/ESA) en Andorra y Liechtenstein, swissALTI3D (© swisstopo) en Suiza, DGM (© BEV y Länder, CC BY 4.0) en Austria, TINITALY
+  (© INGV y regiones, CC BY 4.0) en Italia, DGM1 (© Bayerische Vermessungsverwaltung, CC BY 4.0) en Baviera y DMR (© ARSO,
+  CC BY 4.0) en Eslovenia. Cada estación lleva el suyo en `reliefCredit`, con el del país vecino si asoma a él.
